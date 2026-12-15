@@ -1,0 +1,79 @@
+﻿# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+
+# Operating system
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor configuration
+.vscode/
+.idea/
+.obsidian/
+
+# Generated files
+__pycache__/
+node_modules/
+.venv/
+venv/
+
+# Local and private application data
+.obsidian/workspace.json
+.obsidian/cache/
+.trash/
+
+# Sensitive security assessment reports
+/08. Scanning & Enumeration/Vulnerability Scanning Report.docx
+
+# Network captures and exported traffic
+*.pcap
+*.pcapng
+*.cap
+*.har
+
+# Database dumps and local databases
+*.sql
+*.sqlite
+*.sqlite3
+*.dump
+
+# Security tool outputs
+/zap-reports/
+/burp-projects/
+/nessus-reports/
+/snyk-reports/
+
+# Private configuration and credentials
+*.credentials
+*.secret
+*.token
+secrets/
+credentials/
+
+# Private keys and certificates
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# Backup and temporary archives
+*.zip
+*.7z
+*.rar
+*.tar.gz
+
