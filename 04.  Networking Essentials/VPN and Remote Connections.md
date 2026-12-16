@@ -5,7 +5,7 @@
 A **VPN** creates a secure, encrypted tunnel mechanism the internet between your device and a remote network or server.
 
 It hides your IP address and encrypts all your internet traffic, making it **secure and private**.
-![[VPN.png]]
+![VPN](VPN.png)
 
 ---
 ### Purpose of VPN
@@ -133,7 +133,7 @@ A **proxy** (or proxy server) acts as an **intermediary between a client and the
 | **Protocols Used**     | OpenVPN, IKEv2/IPsec, WireGuard, etc.                  | HTTP, HTTPS, SOCKS                                |
 | **Example**            | NordVPN, Cisco AnyConnect, OpenVPN                     | Squid Proxy, CCProxy, Tor Browser (via proxy)     |
 
-![[VPN Vs Proxy.png]]
+![VPN Vs Proxy](VPN%20Vs%20Proxy.png)
 
 ---
 

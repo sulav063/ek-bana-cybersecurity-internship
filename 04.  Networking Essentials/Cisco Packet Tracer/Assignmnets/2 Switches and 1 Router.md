@@ -1,7 +1,7 @@
 # Network Setup: 8 PCs via 2 Switches and 1 Router with Subnetting
 
 ---
-![[2 switch 1 router.png]]
+![2 switch 1 router](2%20switch%201%20router.png)
 ## Devices
 
 - PCs: PC0 to PC7

@@ -1,5 +1,5 @@
 
-![[Router DHCP Configuration.png]]
+![Router DHCP Configuration](Router%20DHCP%20Configuration.png)
 ## Prerequisites & Equipment
 
 - Cisco Router (at least 2 GigabitEthernet ports)  

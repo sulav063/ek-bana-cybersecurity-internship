@@ -1,7 +1,7 @@
 
 ## Network Design
 
-![[DHCP.png]]
+![DHCP](DHCP.png)
 
 | Device       | Interface | IP Address     | Network             |
 |--------------|-----------|----------------|---------------------|

@@ -1,4 +1,4 @@
-![[04.  Networking Essentials/Cisco Packet Tracer/Static Routing/staticrouting.png]]
+![staticrouting](../Assignmnets/staticrouting.png)
 
 ---
 

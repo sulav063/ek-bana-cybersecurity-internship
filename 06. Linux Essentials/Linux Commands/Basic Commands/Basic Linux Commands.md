@@ -2,152 +2,152 @@
 ## whoami  
 Displays the current logged-in username.  
 **Command:** `whoami`
-![[whoami.png]]
+![whoami](whoami.png)
 
 ---
 ## hostname  
 Shows the name of the computer or system.  
 **Command:** `hostname`
-![[hostname.png]]
+![hostname](hostname.png)
 
 ---
 ## pwd  
 Prints the current working directory.  
 **Command:** `pwd`
-![[pwd.png]]
+![pwd](pwd.png)
 
 ---
 ## ls  
 Lists files and directories in the current location.  
 **Command:** `ls`
-![[ls.png]]
+![ls](ls.png)
 
 ---
 
 ## ls -a  
 Lists **all** files, including hidden files (those starting with a dot).  
 **Command:** `ls -a`
-![[ls -a.png]]
+![ls -a](ls%20-a.png)
 
 ---
 ## cd desktop/  
 Changes directory to the Desktop folder.  
 **Command:** `cd desktop/`
-![[cd Desktop.png]]
+![cd Desktop](cd%20Desktop.png)
 
 ---
 ## touch  
 Creates a new empty file.  
 **Command:** `touch file.txt`
-![[touch.png]]
+![touch](touch.png)
 
 ---
 ## rm  
 Deletes a file.  
 **Command:** `rm file.txt`
-![[rm.png]]
+![rm](rm.png)
 
 ---
 ## mkdir  
 Creates a new directory (folder).  
 **Command:** `mkdir MyFolder`
-![[mkdir.png]]
+![mkdir](mkdir.png)
 
 ---
 ## cp file.txt to another directory  
 Copies a file to another directory.  
 **Command:** `cp file.txt /home/user/Documents/`
-![[cp.png]]
+![cp](cp.png)
 
 ---
 ## ls dir  
 Lists contents of a specific directory.  
 **Command:** `ls dirname/`
-![[ls dir.png]]
+![ls dir](ls%20dir.png)
 
 ---
 ## ls /usr/share  
 Lists files inside the `/usr/share` system directory.  
 **Command:** `ls /usr/share`
-![[ls usr-share.png]]
+![ls usr-share](ls%20usr-share.png)
 
 ---
 ## clear  
 Clears the terminal screen.  
 **Command:** `clear`
-![[clear1.png]]
+![clear1](clear1.png)
 
-![[clear2.png]]
+![clear2](clear2.png)
 
 ---
 ## cd ..  
 Moves **up one level** in the directory tree.  
 **Command:** `cd ..`
-![[cd...png]]
+![cd..](cd...png)
 
 ---
 ## cd Desktop/Dirname  
 Navigates to a specific folder inside Desktop.  
 **Command:** `cd Desktop/Dirname`
-![[cd desktop-dir.png]]
+![cd desktop-dir](cd%20desktop-dir.png)
 
 ---
 ## cd 
 Returns to the **home** directory.  
 **Command:** `cd`
-![[cd.png]]
+![cd](cd.png)
 
 ---
 ## rmdir  
 Removes an **empty** directory.  
 **Command:** `rmdir OldFolder`
-![[rmdir.png]]
+![rmdir](rmdir.png)
 
 ---
 ## rm -rf  
 Forcefully deletes a directory and everything inside it.  
 ⚠️ Be careful with this command.  
 **Command:** `rm -rf FolderName`
-![[rm -rf.png]]
+![rm -rf](rm%20-rf.png)
 
 ---
 ## mv change name  
 Renames a file or folder.  
 **Command:** `mv oldname.txt newname.txt`
-![[mv.png]]
+![mv](mv.png)
 
 ---
 ## mousepad  
 Opens a text editor (GUI-based) called Mousepad.  
 **Command:** `mousepad`
-![[mousepad.png]]
+![mousepad](mousepad.png)
 
 ---
 ## cat text.txt  
 Displays the contents of a text file.  
 **Command:** `cat text.txt`
-![[cat.png]]
+![cat](cat.png)
 
 ---
 ## vi  
 Opens the file in the **vi** text editor.  
 Press `i` to insert, `Esc` to exit insert mode, and `:wq` to save and quit.  
 **Command:** `vi filename.txt`
-![[vi1.png]]
-![[vi2.png]]
+![vi1](vi1.png)
+![vi2](vi2.png)
 
 ---
 ## nano  
 Opens the file in the **nano** text editor (easier than vi).  
 **Command:** `nano filename.txt`
-![[nano1.png]]
-![[nano2.png]]
+![nano1](nano1.png)
+![nano2](nano2.png)
 
 ---
 ## echo  
 Prints a line of text or saves it to a file.  
 **Command:** `echo "Hello Linux"`
-![[echo.png]]
+![echo](echo.png)
 
 ---
 ## find

@@ -11,7 +11,7 @@ This design outlines a SOHO network connecting 2 PCs, 2 laptops, and 1 VoIP phon
 - **Wireless Router (WPC300N)**: Manages DHCP for 2 PCs, 2 laptops, and 1 VoIP phone.
 - **Devices**: 2 PCs, 2 laptops, 1 VoIP phone, and a server.
 - **Connections**: Static routing between Router0 and Router1, DHCP for internal devices.
-![[SOHO.png]]
+![SOHO](SOHO.png)
 ---
 
 ### Router0 Configuration

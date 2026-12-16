@@ -1,6 +1,6 @@
 ## Firewall
 
-![[Firewall.png]]
+![Firewall](Firewall.png)
 
 ### What is a Firewall?
 A **firewall** is a network security device (hardware or software) that **monitors, filters, and controls** incoming and outgoing network traffic based on **predefined security rules**.
@@ -19,7 +19,7 @@ Firewall can be physical device or a software.
 ---
 
 ### Types of Firewalls
-![[Types of Firewall.png]]
+![Types of Firewall](Types%20of%20Firewall.png)
 
 | Type                    | Description                                                                 |
 |-------------------------|-----------------------------------------------------------------------------|
@@ -235,7 +235,7 @@ An **IPS** is like an IDS but **actively blocks or prevents** detected malicious
 
 ## Difference Between Firewall, IDS, and IPS
 
-![[FW vs IDS vs IPS.png]]
+![FW vs IDS vs IPS](FW%20vs%20IDS%20vs%20IPS.png)
 
 | Feature              | **Firewall**                                | **IDS (Intrusion Detection System)**         | **IPS (Intrusion Prevention System)**         |
 |----------------------|----------------------------------------------|-----------------------------------------------|-----------------------------------------------|

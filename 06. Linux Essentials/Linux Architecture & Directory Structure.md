@@ -5,7 +5,7 @@
 
 Linux is a **modular, layered operating system** that interacts with hardware and software using well-defined components. It follows a **monolithic kernel** design.
 
-![[Linux Architcture.png]]
+![Linux Architcture](Linux%20Architcture.png)
 
 ### Key Components:
 
@@ -65,7 +65,7 @@ Linux is a **modular, layered operating system** that interacts with hardware an
 ---
 ## Linux Directory Structure
 
-![[Linux Directory Structure.png]]
+![Linux Directory Structure](Linux%20Directory%20Structure.png)
 
 Linux follows a **hierarchical directory structure**, with the **root (`/`) directory** at the top. Every file or directory stems from `/`.
 

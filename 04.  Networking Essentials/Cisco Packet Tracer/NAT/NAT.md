@@ -1,6 +1,6 @@
 # 🌐 Cisco Packet Tracer Full Setup – DHCP, NAT, Static Routing
 
-![[04.  Networking Essentials/Cisco Packet Tracer/NAT/NAT.png]]
+![NAT](../Assignmnets/NAT.png)
 
 ---
 

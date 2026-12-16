@@ -1,6 +1,6 @@
 ### Design a network for an organization where 3 departments are present each department has 8 employees and all of them will have dynamic IP addresses Network range is 10.10.10.0/24 (HR, Marketing, Management)
 
-![[Assignment - 3 Department DHCP.png]]
+![Assignment - 3 Department DHCP](Assignment%20-%203%20Department%20DHCP.png)
 
 ---
 

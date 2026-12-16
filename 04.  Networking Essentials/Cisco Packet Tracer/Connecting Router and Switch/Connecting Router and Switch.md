@@ -1,6 +1,6 @@
 
 # Full Cisco Packet Tracer Setup: Two Networks with Subnetting and Manual IP Configuration
-![[Connecting Router and Switch.png]]
+![Connecting Router and Switch](Connecting%20Router%20and%20Switch.png)
 
 ---
 ## 1. Subnetting Plan

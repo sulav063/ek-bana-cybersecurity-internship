@@ -143,7 +143,7 @@ Primarily operates at **Layer 7 – Application Layer**, but influences Layer 3 
 
 ### How DHCP Works (DORA Process)
 
-![[DORA.png]]
+![DORA](DORA.png)
 
 The DHCP process is known as the **DORA** process, which consists of four steps:
 

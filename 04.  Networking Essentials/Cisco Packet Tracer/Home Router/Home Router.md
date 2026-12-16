@@ -5,7 +5,7 @@ This configuration connects:
 - Router1 to Router0 and a Server with static IP
 - Static routing is used between Router0 and Router1
 - DHCP is enabled on Laptops and PCs via WPC300N
-![[HomeRouter.png]]
+![HomeRouter](HomeRouter.png)
 
 ---
 
@@ -70,13 +70,13 @@ Set:
 ---
 ### Home router Configuration
 
-![[wirelessrouter0.png]]
+![wirelessrouter0](wirelessrouter0.png)
 
 ### Laptop Config 
 
 Use WPC300N and before using it turn off the laptop
 
-![[laptop.png]]
+![laptop](laptop.png)
 ---
 
 ### PC and Laptop Configuration (via DHCP)
