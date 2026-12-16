@@ -175,7 +175,7 @@ The screenshot shows a terminal-based Snyk workflow and a Snyk Test Report opene
 The report displays an Open Issues value of zero for that particular report.
 
 This is a result from the displayed test report only. It should not be interpreted as proof that every scan or every security testing category was free of vulnerabilities.
-**![](Attachments/Snyk___Static_Application_Security_Testing__SAST_-01-image.png)**
+**![](../../Attachments/Snyk___Static_Application_Security_Testing__SAST_-01-image.png)**
 
 ### Evidence 2 – Snyk CLI Test Summary
 
@@ -185,9 +185,9 @@ The displayed terminal output includes a test summary for Snyk Code analysis and
 
 This result should be associated with that specific test execution rather than treated as a global result for all source-code analysis.
 
-**![](Attachments/Snyk___Static_Application_Security_Testing__SAST_-02-image.png)**
-**![](Attachments/Snyk___Static_Application_Security_Testing__SAST_-03-image.png)**
-**![](Attachments/Snyk___Static_Application_Security_Testing__SAST_-04-image.png)**
+**![](../../Attachments/Snyk___Static_Application_Security_Testing__SAST_-02-image.png)**
+**![](../../Attachments/Snyk___Static_Application_Security_Testing__SAST_-03-image.png)**
+**![](../../Attachments/Snyk___Static_Application_Security_Testing__SAST_-04-image.png)**
 ### Evidence 3 – Snyk Code Report: Cross-Site Scripting
 
 The POC also shows a generated Snyk Code Report containing a Cross-site Scripting (XSS) alert.
@@ -197,7 +197,7 @@ The report presents the finding as High Risk and includes a source-code data-flo
 This demonstrates how Snyk Code can present a potential security issue together with code-level context for further investigation.
 
 **Evidence interpretation:** The zero-issue test summary and the separate XSS report are preserved as separate pieces of evidence. The screenshots do not establish that they represent the same scan execution, the same project state, or a remediation and retest sequence.
-**![](Attachments/Snyk___Static_Application_Security_Testing__SAST_-05-image.png)**
+**![](../../Attachments/Snyk___Static_Application_Security_Testing__SAST_-05-image.png)**
 ## Results and Observations
 
 |Test / Evidence|Observation|

@@ -121,28 +121,28 @@ The exact supported import formats and implementation should be verified against
 ## Proof of Concept (POC)
 
 The supplied POC document contains practical evidence of OWASP ZAP usage.
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-01-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-01-image.png)**
 
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-02-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-02-image.png)**
 OWASP ZAP welcome screen and Automated Scan interface
 
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-03-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-03-image.png)**
 Automated Scan policy selection and target configuration
 
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-04-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-04-image.png)**
 Discovered URLs and crawling activity displayed in ZAP
 
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-05-image.png)**
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-06-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-05-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-06-image.png)**
 Scan activity and Alerts panel
 
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-07-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-07-image.png)**
 Generated ZAP HTML scanning report
 
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-08-image.png)**
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-09-image.png)****![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-10-image.png)**Report summary, alert distribution, and alert-count tables
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-08-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-09-image.png)****![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-10-image.png)**Report summary, alert distribution, and alert-count tables
 
-**![](Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-11-image.png)**
+**![](../../Attachments/Dynamic_Application_Security_Testing_with_OWASP_ZAP-11-image.png)**
 Alert details grouped by risk, confidence, and affected URLs.
 
 ## Dedicated OWASP ZAP Pentest Server
